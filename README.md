@@ -150,9 +150,12 @@ copied, mirrored and argued about. See `PUBLISHING.md` §1.
 
 ## Project guides
 
+- [Android device testing](DEVICE_TESTING.md)
+
 - [Contributing](CONTRIBUTING.md)
 - [Android development notes](ANDROID.md)
 - [Publishing notes](PUBLISHING.md)
 - [Continuous integration runs](https://github.com/harsh000h/SceneGuard/actions)
 
 For a problem report, include your platform, app version, and the steps needed to reproduce it.
+
