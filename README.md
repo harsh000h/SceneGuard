@@ -147,3 +147,12 @@ copied, mirrored and argued about. See `PUBLISHING.md` §1.
    names in prose only; no logos, no studio key art in screenshots.
 3. Set the repo's Security policy tab to point at `SECURITY.md`.
 4. Expect the first issue to be "add skip-violence". The answer is in `CONTRIBUTING.md`.
+
+## Project guides
+
+- [Contributing](CONTRIBUTING.md)
+- [Android development notes](ANDROID.md)
+- [Publishing notes](PUBLISHING.md)
+- [Continuous integration runs](https://github.com/harsh000h/SceneGuard/actions)
+
+For a problem report, include your platform, app version, and the steps needed to reproduce it.
